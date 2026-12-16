@@ -1,0 +1,548 @@
+fileFormatVersion: 2
+guid: 246fba53432a02f46bdc6384cc109aed
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3611731648672762613
+    second: evs-morte-002_0
+  - first:
+      213: 5035254921967389095
+    second: evs-morte-002_1
+  - first:
+      213: -6674184350182606220
+    second: evs-morte-002_2
+  - first:
+      213: -2227478849567908600
+    second: evs-morte-002_3
+  - first:
+      213: -4808579631315053697
+    second: evs-morte-002_4
+  - first:
+      213: -5925535896684931075
+    second: evs-morte-002_5
+  - first:
+      213: 3977278412001792211
+    second: evs-morte-002_6
+  - first:
+      213: 8997009159075896086
+    second: evs-morte-002_7
+  - first:
+      213: 1997487826584800691
+    second: evs-morte-002_8
+  - first:
+      213: 5779930680800623041
+    second: evs-morte-002_9
+  - first:
+      213: 649639918997885527
+    second: evs-morte-002_10
+  - first:
+      213: -9133941627402900430
+    second: evs-morte-002_11
+  - first:
+      213: 1705845100912918109
+    second: evs-morte-002_12
+  - first:
+      213: 7719144199005000581
+    second: evs-morte-002_13
+  - first:
+      213: 4315503672342367696
+    second: evs-morte-002_14
+  - first:
+      213: -5887612649001198754
+    second: evs-morte-002_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: evs-morte-002_0
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 395
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa0d277cc27f1230800000000000000
+      internalID: 3611731648672762613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evs-morte-002_1
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 383
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a947617ca1d0e540800000000000000
+      internalID: 5035254921967389095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evs-morte-002_2
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 359
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47af4e1e1b88063a0800000000000000
+      internalID: -6674184350182606220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evs-morte-002_3
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 371
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d1fcab9c76611e0800000000000000
+      internalID: -2227478849567908600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evs-morte-002_4
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 323
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7399416d4e744db0800000000000000
+      internalID: -4808579631315053697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evs-morte-002_5
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 335
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df7d44e2f7444cda0800000000000000
+      internalID: -5925535896684931075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evs-morte-002_6
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 335
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d05238a4a1223730800000000000000
+      internalID: 3977278412001792211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evs-morte-002_7
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 323
+        width: 50
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61b97a7792ccbdc70800000000000000
+      internalID: 8997009159075896086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evs-morte-002_8
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 287
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bd01ca589088bb10800000000000000
+      internalID: 1997487826584800691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evs-morte-002_9
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 287
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c9b08fa450763050800000000000000
+      internalID: 5779930680800623041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evs-morte-002_10
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 143
+        width: 74
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75258cb701cf30900800000000000000
+      internalID: 649639918997885527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evs-morte-002_11
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 203
+        width: 50
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c2f7bcb78bd3180800000000000000
+      internalID: -9133941627402900430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evs-morte-002_12
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 239
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e31c1d4116ca710800000000000000
+      internalID: 1705845100912918109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evs-morte-002_13
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 251
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583d5bf40c8ef1b60800000000000000
+      internalID: 7719144199005000581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evs-morte-002_14
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 143
+        width: 14
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd4cd8b9bfb3eb30800000000000000
+      internalID: 4315503672342367696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evs-morte-002_15
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 23
+        width: 290
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5bdf295d7ffa4ea0800000000000000
+      internalID: -5887612649001198754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      evs-morte-002_0: 3611731648672762613
+      evs-morte-002_1: 5035254921967389095
+      evs-morte-002_10: 649639918997885527
+      evs-morte-002_11: -9133941627402900430
+      evs-morte-002_12: 1705845100912918109
+      evs-morte-002_13: 7719144199005000581
+      evs-morte-002_14: 4315503672342367696
+      evs-morte-002_15: -5887612649001198754
+      evs-morte-002_2: -6674184350182606220
+      evs-morte-002_3: -2227478849567908600
+      evs-morte-002_4: -4808579631315053697
+      evs-morte-002_5: -5925535896684931075
+      evs-morte-002_6: 3977278412001792211
+      evs-morte-002_7: 8997009159075896086
+      evs-morte-002_8: 1997487826584800691
+      evs-morte-002_9: 5779930680800623041
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
